@@ -4,17 +4,10 @@ AI visualization tool for MR Walls Lake pattern in architectural spaces.
 
 ## Setup
 
-1. **Get your FAL API key**
-   - Go to [fal.ai/dashboard](https://fal.ai/dashboard)
-   - Create account / login
-   - Go to API Keys → Create new key → Copy
+1. **The key** to the picture service (fal.ai) is a setting of the Vercel project named `FAL_API_KEY`.
+   Never write it in the code: this repository and the page are public. Only `api/picture.js`, on the server, reads it.
 
-2. **Add your API key**
-   - Open `src/App.jsx`
-   - Find line 10: `const FAL_API_KEY = "YOUR_FAL_API_KEY";`
-   - Replace `YOUR_FAL_API_KEY` with your actual key
-
-3. **Deploy to Vercel**
+2. **Deploy to Vercel**
    - Push this repo to GitHub
    - Go to [vercel.com/new](https://vercel.com/new)
    - Import your repo
